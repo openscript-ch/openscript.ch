@@ -51,7 +51,7 @@ const sections = await Promise.all(
       <p>{data.description}</p>
       <Content />
       {data.callToAction && (
-        <Button href="mailto:hi@openscript.ch" withArrow>
+        <Button resolvePath href="/future/collaboration#contact" withArrow>
           {data.callToAction}
         </Button>
       )}

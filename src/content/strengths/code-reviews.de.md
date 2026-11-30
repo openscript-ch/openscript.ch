@@ -12,3 +12,10 @@ die Applikation am laufen zu halten.
 Mit unserem geschulten Auge helfen wir Ihnen gerne dabei, diesen Problemen vorzubeugen. Wir nehmen
 den generierten Code genauestens unter die Lupe und finden konzeptionelle, inhaltliche oder technische
 Schwächen, bevor es zur Katastrophe kommt.
+
+#### Mögliche Unterstützungsarten
+
+- Qualitätssicherung
+- Bestandesanalyse
+- Aufwandschätzungen
+- Workshops

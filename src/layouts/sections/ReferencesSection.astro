@@ -25,8 +25,8 @@ const projects = await Promise.all(
 ---
 
 <Accordion>
-  {projects.map(({ id, data, Content }, i) => (
-    <AccordionItem id={id} name={data.projectName} variant="minimal" open={i === 0}>
+  {projects.map(({ id, data, Content }) => (
+    <AccordionItem id={id} name={data.projectName} variant="minimal">
       <div slot="pretext">
         <Heading level="h3" size="h6" class="title" slot="title">
           {data.projectName}
@@ -35,7 +35,11 @@ const projects = await Promise.all(
           </div>
         </Heading>
         <div class="preview">
-          <span>{data.summary}</span>
+          <div>
+            <p class="subtitle">{data.title}</p>
+            <p class="summary">{data.summary}</p>
+          </div>
+
           <div class="image">
             {data.logo && <Image height={120} src={data.logo} alt={data.projectName} />}
           </div>
@@ -54,8 +58,13 @@ const projects = await Promise.all(
     justify-content: space-between;
     gap: var(--size-gutter-huge);
 
-    span {
-      width: 75%;
+    .subtitle {
+      margin-top: 0;
+      font-style: italic;
+    }
+
+    .summary {
+      margin: 0;
     }
 
     .image {
