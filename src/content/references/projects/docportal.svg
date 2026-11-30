@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 696.026 622.18604"
+   width="696.026"
+   height="622.18604"
+   version="1.1"
+   id="svg66"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.4.2 (ebf0e94, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview66"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.54552185"
+     inkscape:cx="531.60107"
+     inkscape:cy="963.2978"
+     inkscape:window-width="3440"
+     inkscape:window-height="1400"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg66" />
+  <title
+     id="title1">Observe, Document, Agree</title>
+  <desc
+     id="desc1">A triangular partnership emblem with three participants surrounding an eye, a training report, and a green agreement checkmark.</desc>
+  <defs
+     id="defs44">
+    <linearGradient
+       id="linearGradient46"
+       x1="781"
+       y1="433"
+       x2="799"
+       y2="545"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#ffba19"
+         id="stop45"
+         offset="0"
+         style="stop-color:#097aed;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#ff7113"
+         id="stop46"
+         style="stop-color:#00489a;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="blue-body"
+       x1="441"
+       y1="140"
+       x2="658"
+       y2="485"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#0879ed"
+         id="stop10" />
+      <stop
+         offset=".5"
+         stop-color="#0056b6"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#002c60"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="blue-ribbon"
+       x1="661"
+       y1="234"
+       x2="702"
+       y2="500"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#0786ff"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#0062d4"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="green-body"
+       x1="260"
+       y1="375"
+       x2="503"
+       y2="683"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#4ccc78"
+         id="stop17" />
+      <stop
+         offset=".48"
+         stop-color="#0ba17e"
+         id="stop18" />
+      <stop
+         offset="1"
+         stop-color="#00635f"
+         id="stop19" />
+    </linearGradient>
+    <linearGradient
+       id="green-fold"
+       x1="331"
+       y1="413"
+       x2="431"
+       y2="626"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#3dc875"
+         id="stop20" />
+      <stop
+         offset=".53"
+         stop-color="#00976e"
+         id="stop21" />
+      <stop
+         offset="1"
+         stop-color="#004e4e"
+         id="stop22" />
+    </linearGradient>
+    <linearGradient
+       id="green-head"
+       x1="208"
+       y1="436"
+       x2="257"
+       y2="544"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.79277919,0,0,0.79277919,48.282448,101.12375)">
+      <stop
+         stop-color="#42cb7c"
+         id="stop23" />
+      <stop
+         offset="1"
+         stop-color="#00877b"
+         id="stop24" />
+    </linearGradient>
+    <linearGradient
+       id="orange-body"
+       x1="687"
+       y1="381"
+       x2="739"
+       y2="664"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#ffac13"
+         id="stop25" />
+      <stop
+         offset=".48"
+         stop-color="#ffad0b"
+         id="stop26" />
+      <stop
+         offset="1"
+         stop-color="#ff571e"
+         id="stop27" />
+    </linearGradient>
+    <linearGradient
+       id="orange-fold"
+       x1="602"
+       y1="478"
+       x2="621"
+       y2="613"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#ffcf1c"
+         id="stop28" />
+      <stop
+         offset="1"
+         stop-color="#ffab0c"
+         id="stop29" />
+    </linearGradient>
+    <linearGradient
+       id="orange-head"
+       x1="781"
+       y1="433"
+       x2="799"
+       y2="545"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.82465932,0,0,0.82465932,139.04516,85.566253)">
+      <stop
+         stop-color="#ffba19"
+         id="stop30" />
+      <stop
+         offset="1"
+         stop-color="#ff7113"
+         id="stop31" />
+    </linearGradient>
+    <linearGradient
+       id="check-rim"
+       x1="547"
+       y1="438"
+       x2="644"
+       y2="575"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#c0ead3"
+         id="stop40" />
+      <stop
+         offset=".5"
+         stop-color="#71bf99"
+         id="stop41" />
+      <stop
+         offset="1"
+         stop-color="#8cba65"
+         id="stop42" />
+    </linearGradient>
+    <linearGradient
+       id="check-disc"
+       x1="562"
+       y1="447"
+       x2="624"
+       y2="575"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#40cb78"
+         id="stop43" />
+      <stop
+         offset="1"
+         stop-color="#009480"
+         id="stop44" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient46"
+       id="linearGradient1"
+       gradientUnits="userSpaceOnUse"
+       x1="745.92139"
+       y1="453.30582"
+       x2="834.07861"
+       y2="524.69409"
+       gradientTransform="matrix(0.85653944,0,0,0.85653944,-167.08259,-307.97732)" />
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter59"
+       x="-0.024966537"
+       y="-0.018253011"
+       width="1.0603358"
+       height="1.0441114">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood58" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="3.000000"
+         id="feGaussianBlur58" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="3.000000"
+         dy="3.000000"
+         id="feOffset58" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite58" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite59" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter61"
+       x="-0.043902439"
+       y="-0.043902439"
+       width="1.1060976"
+       height="1.1060976">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood59" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="3.000000"
+         id="feGaussianBlur59" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="3.000000"
+         dy="3.000000"
+         id="feOffset59" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite60" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite61" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter63"
+       x="-0.016763348"
+       y="-0.023911008"
+       width="1.0400871"
+       height="1.0594454">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood61" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="3.000000"
+         id="feGaussianBlur61" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="3.000000"
+         dy="3.000000"
+         id="feOffset61" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite62" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite63" />
+    </filter>
+  </defs>
+  <g
+     id="g46"
+     inkscape:label="blue"
+     transform="translate(-158.59116,-52.513924)">
+    <path
+       d="m 573,135 c 43,7 72,49 97,94 l 44,78 c 26,58 4.11139,159.46076 -43.88861,214.46076 C 594.85068,478.35026 530.43256,242.76325 573,135 Z"
+       fill="url(#blue-ribbon)"
+       id="path47"
+       sodipodi:nodetypes="ccccc"
+       style="fill:url(#blue-ribbon)" />
+    <path
+       d="M 250.03798,419.86835 382,190 c 22,-34 41,-51 69,-55 12,23 35,38 61,38 27,0 50,-15 61,-38 38,7 66,43 83,88 83.71398,219.2509 -243.59713,242.5548 -405.96202,196.86835 z"
+       fill="url(#blue-body)"
+       stroke="#72bcff"
+       stroke-opacity="0.35"
+       id="path48"
+       sodipodi:nodetypes="cccsccc"
+       style="fill:url(#blue-body)" />
+    <circle
+       cx="512.1532"
+       cy="110.01392"
+       r="48.822746"
+       fill="url(#orange-head)"
+       stroke="#ffdc7e"
+       stroke-opacity="0.55"
+       id="circle57-5"
+       style="fill:url(#linearGradient1);stroke-width:0.856539" />
+    <path
+       d="m 255.22279,417.27595 c 47,-79 108.23413,-202.56462 178.23413,-197.56462 C 474.45692,221.71133 494,272 527,300 463.37321,460.07539 363.09322,441.07546 255.22279,417.27595 Z"
+       fill="#033a6d"
+       id="path49"
+       sodipodi:nodetypes="cccc" />
+  </g>
+  <g
+     id="g48"
+     transform="matrix(0.98122548,0,0,0.98122548,-604.96291,14.88065)"
+     style="display:inline;filter:url(#filter59)"
+     inkscape:label="doc">
+    <path
+       id="rect46"
+       style="fill:#ecf2f9;stroke-width:0.961;stroke-dasharray:none"
+       d="m 853.68964,185.64139 h 246.03876 c 11.7302,0 21.1736,9.44344 21.1736,21.17365 v 352.10817 c 0,11.7302 -9.4434,21.17365 -21.1736,21.17365 H 853.68964 c -11.7302,0 -21.17365,-9.44345 -21.17365,-21.17365 V 206.81504 c 0,-11.73021 9.44345,-21.17365 21.17365,-21.17365 z" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 870.38878,534.89768 H 1083.0292"
+       id="path53" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,496.42476 h 212.6404"
+       id="path53-1" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,457.95184 h 212.6404"
+       id="path53-7" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.38879,227.11431 h 90.34436"
+       id="path53-9"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,419.47892 h 212.6404"
+       id="path53-6" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,381.006 h 212.6404"
+       id="path53-62" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,342.53307 h 212.6404"
+       id="path53-18" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,304.06015 h 90.34435"
+       id="path53-92"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:#ecf2f9;fill-opacity:1;stroke:#708eb5;stroke-width:6;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 870.3888,265.58723 h 90.34435"
+       id="path53-2"
+       sodipodi:nodetypes="cc" />
+  </g>
+  <g
+     id="partnership-triangle"
+     stroke-linejoin="round"
+     style="display:inline;filter:url(#filter63)"
+     inkscape:label="green"
+     transform="translate(-158.59116,-52.513924)">
+    <path
+       d="M 625,664 H 248 C 189.69803,664 135.77923,609.70485 186.43544,534.3519 243.82627,584.62561 302.22552,529.21829 303.5443,484.09621 331.06067,520.02855 490.35541,650.6223 625,664 Z"
+       fill="url(#green-body)"
+       stroke="#89e6b6"
+       stroke-opacity="0.3"
+       id="path50"
+       style="display:inline;fill:url(#green-body)"
+       sodipodi:nodetypes="csccc" />
+    <path
+       d="M 315,363 C 416.45601,356.82305 270.06839,597.98033 625,664 487.65378,659.88402 271.41073,568.1369 268.85318,545.11899 300.24347,527.52115 323.45192,444.46656 245,423 c 27,-43 47,-61 70,-60 z"
+       fill="url(#green-fold)"
+       id="path51"
+       sodipodi:nodetypes="ccccc"
+       style="display:inline;fill:url(#green-fold)" />
+    <circle
+       cx="233"
+       cy="488"
+       r="45.188416"
+       fill="url(#green-head)"
+       stroke="#8ae6b0"
+       stroke-opacity="0.4"
+       id="circle55"
+       style="display:inline;fill:url(#green-head);stroke-width:0.792779" />
+  </g>
+  <g
+     id="g47"
+     style="display:inline"
+     inkscape:label="orange"
+     transform="translate(-158.59116,-52.513924)">
+    <path
+       d="M 698.09376,281.64626 C 723.06164,319.9099 741.02255,351.65534 782,423 c -35,7 -58,33 -56,68 1,29 20,51 51,59 22,6 44,-1 60,-15 39,55 8,129 -59,129 H 625 C 546.68725,649.66152 455.82808,638.45965 430,611 638.77773,614.20837 768.05359,442.79099 698.09376,281.64626 Z"
+       fill="url(#orange-body)"
+       stroke="#ffd067"
+       stroke-opacity="0.34"
+       id="path46"
+       sodipodi:nodetypes="cccccsccc"
+       style="fill:url(#orange-body)" />
+    <path
+       d="m 718.76599,325.90098 c 50.17824,136.57363 -78.17283,226.5056 32.753,228.76484 -70,62 -141.67532,83.58758 -307.56139,58.62556 237.97293,1.6979 311.5307,-207.17569 274.80839,-287.3904 z"
+       fill="url(#orange-fold)"
+       id="path52"
+       sodipodi:nodetypes="cccc"
+       style="fill:url(#orange-fold)" />
+    <circle
+       cx="793"
+       cy="488"
+       r="47.005581"
+       fill="url(#orange-head)"
+       stroke="#ffdc7e"
+       stroke-opacity="0.55"
+       id="circle57"
+       style="fill:url(#orange-head);stroke-width:0.824659" />
+  </g>
+  <g
+     id="agreement"
+     transform="matrix(0.68967791,0,0,0.68967791,7.4117197,-82.493717)"
+     inkscape:label="check"
+     style="display:inline;filter:url(#filter61)">
+    <circle
+       cx="593"
+       cy="511"
+       r="82"
+       fill="url(#check-rim)"
+       id="circle65"
+       style="fill:url(#check-rim)" />
+    <circle
+       cx="593"
+       cy="509"
+       r="70"
+       fill="url(#check-disc)"
+       stroke="#65d39b"
+       stroke-width="1"
+       id="circle66"
+       style="fill:url(#check-disc)" />
+    <path
+       d="m 558,509 26,26 46,-49"
+       fill="none"
+       stroke="#ffffff"
+       stroke-width="21"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path66" />
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Observe, Document, Agree</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>
