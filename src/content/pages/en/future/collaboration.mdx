@@ -4,5 +4,94 @@ title: Collaboration
 ---
 
 import Button from '../../../../components/Button.astro';
+import Sprite from '../../../../components/Sprite.astro';
+import Divider from '../../../../components/Divider.astro';
+import ProjectTypeRadios from '../../../../components/ProjectTypeRadios.astro';
 
-<section>TRANSLATE DE after review</section>
+<section>
+
+    Your active involvement is an integral part of working with us. This is how we work ...
+
+  <ProjectTypeRadios
+    labels={{
+      greenfield: 'For a new project',
+      existing: 'For an existing project',
+      rescue: 'For a project in trouble',
+    }}
+  >
+    <div data-project-type-rescue>
+
+    ### First aid
+
+    For urgent matters, we provide quick and straightforward assistance, e.g. in the form of
+    consulting, bug fixes, or securing and administering your infrastructure.
+
+    </div>
+
+    ### Getting to know you
+
+    We look forward to meeting you in person and getting to know you at your premises so that we can understand
+    your needs precisely. First, we want to find out what you really need and how we can shape our collaboration
+    to make it as productive as possible for both sides.
+
+    <div data-project-type-existing data-project-type-rescue>
+
+    ### Assessment
+
+    We review documentation, source code, infrastructure, dependencies, data flows, and existing deployments.
+    Among other things, we assess security, maintainability, performance, backup and recovery procedures, and
+    third-party integrations. We record missing information and risks as issues.
+
+    </div>
+
+    ### Preparation
+
+    We clarify access, responsibilities, and available artifacts. Source code, documentation, configurations,
+    and deployments should remain in your possession wherever possible and be versioned and stored in a
+    traceable manner.
+
+    For all developers, we set up a local development environment in a comprehensible way so that it reflects
+    the production environment as closely as possible while still enabling efficient and effective work and
+    allowing us to implement changes promptly.
+
+    <div data-project-type-existing data-project-type-greenfield>
+
+    ### Requirements and implementation
+
+    We keep work packages as small as possible, estimate them, and only implement them after consulting
+    you. Your involvement is especially important to us during this phase.
+
+    Before making major changes, we create a reproducible testing or staging environment where necessary and
+    check backups and a possible rollback. We then work together to create and prioritize an action plan.
+
+    Existing features or structures are only replaced when there is a technical or economic justification.
+
+    </div>
+
+    ### Review and approval
+
+    We test changes both automatically and manually. You then review the changes yourself on the test system
+    and approve them. Feedback is documented and addressed before deployment to production.
+
+    ### Production deployment
+
+    We plan releases transparently, roll them out in stages, and ensure that a rollback or an appropriate
+    recovery is possible.
+
+    ### Monitoring and follow-up
+
+    We monitor the agreed systems and notify you of relevant errors or security issues in accordance with the
+    agreed service hours. After releases, we check the key features and document the results.
+
+  </ProjectTypeRadios>
+</section>
+
+<Sprite name="birdhouse" style={{ width: '100%', height: 'auto',  background: "var(--color-white)" }} />
+
+<section id="contact" style={{ paddingTop: '5rem' }} >
+  Does this approach match your expectations?
+
+  <Button href="mailto:hi@openscript.ch" withArrow>
+    Then get in touch with us
+  </Button>
+</section>
