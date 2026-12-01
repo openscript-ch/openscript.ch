@@ -13,15 +13,12 @@ const companies = await getCollection(
 
 <div class="grid">
   {companies.map((c) => (
-    <Tile variant="turnable" id={c.id} crease>
+    <Tile variant="default" id={c.id}>
       <div slot="front">
         <div class="card front-card">
           <Image src={c.data.logo} alt={c.data.companyName} />
           <span>{c.data.companyName}</span>
         </div>
-      </div>
-      <div class="card" slot="back">
-        {c.data.details}
       </div>
     </Tile>
   ))}

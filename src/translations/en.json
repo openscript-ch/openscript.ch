@@ -1,6 +1,7 @@
 {
   "services.section": {
-    "title": "What we offer"
+    "title": "What we offer",
+    "strengths": "Related strengths"
   },
   "strengths.view": {
     "references": "Related references"
