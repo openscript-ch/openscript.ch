@@ -4,7 +4,7 @@ sprite: server
 service: software-development
 ---
 
-Mit dem gebündelten Know-How aus insgesamt über 50 Jahren in der Informatik decken wir ein breites
+Mit dem gebündelten Know-How aus fast 50 Jahren in der Informatik decken wir ein breites
 Spektrum von Möglichkeiten für den Betrieb von Applikationen ab:
 
 - Betrieb in einer Schweizer Public Cloud

@@ -2,3 +2,68 @@
 path: participation
 title: Participation
 ---
+
+import Sprite from '../../../../components/Sprite.astro';
+import Button from '../../../../components/Button.astro';
+import Divider from '../../../../components/Divider.astro';
+import MainAside from '../../../../layouts/groups/MainAside.astro';
+
+<section>
+  We are a small team with clear values, high standards, and great pride in our craft. Working with
+  us means helping shape the company, taking responsibility, and trying new approaches—not having a
+  conventional 9-to-5 job:
+</section>
+
+<Divider
+  kind="single"
+  firstSegmentColor="var(--color-white)"
+  fixAntialiasingBottom={true}
+  background="var(--color-background)"
+/>
+
+<section class="white-background">
+  <MainAside>
+    <slot>
+
+      ### Have a say
+
+      We see ourselves as a holacratically organized company. As a team, we make
+      strategic decisions together. We want everyone not only to complete their tasks, but also to
+      think actively and help shape and support the company's development.
+
+      ### Take responsibility
+
+      Each of us takes responsibility for ourselves, our work, and the
+      company. We look for the best solutions to our clients' challenges.
+
+      ### Learn and share new things
+
+      We are not afraid to try something new. We see internal projects
+      as a testing ground: a space where we can test new ideas, explore unfamiliar paths, and even
+      fail. What matters is that we learn from it and move forward. We share our new experiences with
+      one another, with our clients, and with the participants in our courses.
+
+      ### Have fun
+
+      We enjoy writing really good software and finding the best solutions for our
+      clients. We take our work seriously, but not always ourselves. A game together after lunch, a
+      round of chess during a break, and a generous helping of humor are all part of our day.
+
+    </slot>
+    <Sprite name="dig" slot="aside" style={{ width: '100%' }} />
+
+  </MainAside>
+</section>
+
+<Divider
+  kind="single"
+  firstSegmentColor="var(--color-white)"
+  flipVertical={true}
+  fixAntialiasingBottom={true}
+/>
+
+<section>
+  Would you like to become part of the team?
+
+  <Button href="mailto:hi@openscript.ch" withArrow>Get in touch with us</Button>
+</section>
