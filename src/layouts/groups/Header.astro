@@ -196,7 +196,7 @@ const navigation = await prepareNavigation(`main/${locale}`);
   }
 </style>
 
-<header>
+<header transition:name="header" transition:animate="none">
   <a href={resolvePath(`${locale === C.DEFAULT_LOCALE ? '' : locale}`)}>
     <Sprite name="brand" />
   </a>

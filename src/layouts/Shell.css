@@ -136,7 +136,8 @@ body > :is(header, footer) {
   padding: 0 var(--size-page-padding);
 }
 
-body > :is(header, footer) {
+body > :is(header, footer),
+::view-transition-group(header) {
   z-index: 10;
 }
 
