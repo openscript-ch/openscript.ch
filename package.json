@@ -66,7 +66,7 @@
     "favicons": "^7.3.1",
     "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0",
     "prettier-plugin-astro": "^1.1.2",
     "sirv": "^3.0.2",
