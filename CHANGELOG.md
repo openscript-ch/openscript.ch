@@ -1,5 +1,11 @@
 # openscript-ch-website
 
+## 0.9.2
+
+### Patch Changes
+
+- 1a846e9: Get rid of `pull_request_target` in workflow files.
+
 ## 0.9.1
 
 ### Patch Changes
