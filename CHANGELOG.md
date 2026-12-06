@@ -1,5 +1,11 @@
 # openscript-ch-website
 
+## 0.9.1
+
+### Patch Changes
+
+- 129ac16: Add analytics.
+
 ## 0.9.0
 
 ### Minor Changes
