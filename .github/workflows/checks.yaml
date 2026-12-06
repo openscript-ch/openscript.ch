@@ -18,8 +18,9 @@ env:
   BUILD_PATH: '.'
 
 jobs:
-  build:
-    name: Build
+  checks:
+    name: Checks
+    if: github.event_name != 'pull_request' || github.head_ref != 'changeset-release/master'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
