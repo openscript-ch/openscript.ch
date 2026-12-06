@@ -24,4 +24,18 @@ const keywords = props.keywords;
 <title>{title}</title>
 <meta name="author" content={author} />
 <meta name="description" content={description} />
+{import.meta.env.PROD && (
+  <>
+    <script
+      defer
+      src="https://a1.obin.ch/script.js"
+      data-website-id="d0a231c7-f470-427a-a587-ac301968c098"
+    ></script>
+    <script
+      defer
+      src="https://a1.obin.ch/recorder.js"
+      data-website-id="d0a231c7-f470-427a-a587-ac301968c098"
+    ></script>
+  </>
+)}
 {keywords && <meta name="keywords" content={keywords} />}
