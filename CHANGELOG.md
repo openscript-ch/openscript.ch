@@ -1,5 +1,11 @@
 # openscript-ch-website
 
+## 0.9.3
+
+### Patch Changes
+
+- 4ca6aa4: Improve deployment of the pages.
+
 ## 0.9.2
 
 ### Patch Changes
