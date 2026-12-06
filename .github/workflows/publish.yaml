@@ -12,6 +12,10 @@ jobs:
     if: github.event.pull_request.merged == true && github.event.pull_request.head.ref == 'changeset-release/master'
     name: Publish
     runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: write
+      pull-requests: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -40,14 +44,10 @@ jobs:
           publish-script: pnpm tag
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    outputs:
-      ref: ${{ github.ref }}
-      published: ${{ steps.changesets.outputs.published }}
 
-  deploy-to-static-file-host:
-    name: Deploy to Static File Host
-    uses: ./.github/workflows/deploy.yaml
-    needs: publish
-    with:
-      ref: ${{ needs.publish.outputs.ref }}
-    if: ${{ needs.publish.outputs.published }}
+      - name: Trigger deployment
+        if: steps.changesets.outputs.published == 'true'
+        run: gh workflow run deploy.yaml --ref master
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
