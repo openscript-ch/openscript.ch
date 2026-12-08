@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@anolilab/unplugin-favicons": "^6.0.0",
-    "@astrojs/compiler-rs": "^0.5.3",
+    "@astrojs/compiler-rs": "^0.6.0",
     "@changesets/cli": "^3.1.0",
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.11",
@@ -66,12 +66,12 @@
     "favicons": "^7.3.1",
     "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.95.0",
     "prettier-plugin-astro": "^1.1.2",
     "sirv": "^3.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.28.0"
 }
