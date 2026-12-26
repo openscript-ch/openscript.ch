@@ -66,12 +66,12 @@
     "favicons": "^7.3.1",
     "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.95.0",
     "prettier-plugin-astro": "^1.1.2",
     "sirv": "^3.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
